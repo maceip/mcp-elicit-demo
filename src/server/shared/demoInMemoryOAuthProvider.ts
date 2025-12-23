@@ -8,8 +8,8 @@ import type {
     OAuthRegisteredClientsStore,
     OAuthServerProvider,
     OAuthTokens
-} from '@modelcontextprotocol/server';
-import { createOAuthMetadata, InvalidRequestError, mcpAuthRouter, resourceUrlFromServerUrl } from '@modelcontextprotocol/server';
+} from '@modelcontextprotocol/sdk';
+import { createOAuthMetadata, InvalidRequestError, mcpAuthRouter, resourceUrlFromServerUrl } from '@modelcontextprotocol/sdk';
 import type { Request, Response } from 'express';
 import express from 'express';
 

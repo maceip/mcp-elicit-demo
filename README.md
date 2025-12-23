@@ -5,6 +5,7 @@
 ### Prerequisites
 
 - Node.js 20+
+- pnpm 10.24.0+ (required - npm will be rejected)
 - `gcloud` CLI installed (see below)
 
 ### Install gcloud CLI
@@ -28,19 +29,19 @@ Or the server will prompt you to use mocked credentials for testing.
 ### Install
 
 ```bash
-npm install
+pnpm install
 ```
 
 ### Run
 
 **Terminal 1 - Start Server:**
 ```bash
-npm run server
+pnpm run server
 ```
 
 **Terminal 2 - Start Client:**
 ```bash
-npm run client
+pnpm run client
 ```
 
 ### See Elicitation in Action

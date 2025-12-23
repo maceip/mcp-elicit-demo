@@ -3,8 +3,8 @@ import type { ServerConfig, AppState } from './types.js';
 import { createMCPClient, disconnectClient } from '../services/mcpClient.js';
 import { deleteTokens } from '../services/oauth.js';
 import { getCallbackUrl } from '../services/config.js';
-import type { ElicitRequest, CallToolRequest } from '@modelcontextprotocol/client';
-import { CallToolResultSchema, ErrorCode, McpError } from '@modelcontextprotocol/client';
+import type { ElicitRequest, CallToolRequest } from '@modelcontextprotocol/sdk';
+import { CallToolResultSchema, ErrorCode, McpError } from '@modelcontextprotocol/sdk';
 
 export interface ServerConnectionHandlers {
     connectServer: (serverId: string) => Promise<void>;

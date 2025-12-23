@@ -1,5 +1,5 @@
 import { createServer } from 'node:http';
-import type { Client, StreamableHTTPClientTransport, Tool } from '@modelcontextprotocol/client';
+import type { Client, StreamableHTTPClientTransport, Tool } from '@modelcontextprotocol/sdk';
 import {
     Client as MCPClient,
     ElicitRequestSchema,
@@ -9,12 +9,12 @@ import {
     McpError,
     StreamableHTTPClientTransport as MCPStreamableHTTPClientTransport,
     UnauthorizedError
-} from '@modelcontextprotocol/client';
+} from '@modelcontextprotocol/sdk';
 import type {
     ElicitRequest,
     ElicitRequestURLParams,
     OAuthClientMetadata
-} from '@modelcontextprotocol/client';
+} from '@modelcontextprotocol/sdk';
 import { InMemoryOAuthClientProvider } from '../../shared/simpleOAuthClientProvider.js';
 import { loadTokens, saveTokens, deleteTokens } from './oauth.js';
 import { openBrowser } from './browser.js';

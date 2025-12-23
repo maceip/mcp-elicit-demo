@@ -3,7 +3,7 @@ import type {
     Client,
     StreamableHTTPClientTransport,
     Tool
-} from '@modelcontextprotocol/client';
+} from '@modelcontextprotocol/sdk';
 
 export type ViewType = 'servers' | 'tools' | 'logs' | 'help';
 

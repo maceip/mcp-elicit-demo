@@ -17,7 +17,7 @@ import { join } from 'node:path';
 import * as readline from 'node:readline';
 
 import { setupAuthServer } from './shared/demoInMemoryOAuthProvider.js';
-import type { CallToolResult, ElicitRequestURLParams } from '@modelcontextprotocol/server';
+import type { CallToolResult, ElicitRequestURLParams } from '@modelcontextprotocol/sdk';
 import {
     checkResourceAllowed,
     createMcpExpressApp,
@@ -28,7 +28,7 @@ import {
     requireBearerAuth,
     StreamableHTTPServerTransport,
     UrlElicitationRequiredError
-} from '@modelcontextprotocol/server';
+} from '@modelcontextprotocol/sdk';
 import type { Request, Response } from 'express';
 import express from 'express';
 import cors from 'cors';

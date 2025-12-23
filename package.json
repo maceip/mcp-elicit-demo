@@ -3,15 +3,20 @@
   "version": "1.0.0",
   "description": "MCP Google Cloud ADC Demo with TUI Client",
   "type": "module",
+  "packageManager": "pnpm@10.24.0",
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=10.24.0"
+  },
   "scripts": {
+    "preinstall": "npx only-allow pnpm",
     "server": "tsx src/server/gcloudAdcServer.ts",
     "client": "tsx src/client/tui-client/index.tsx",
     "dev:server": "tsx watch src/server/gcloudAdcServer.ts",
     "dev:client": "tsx watch src/client/tui-client/index.tsx"
   },
   "dependencies": {
-    "@modelcontextprotocol/client": "git+https://github.com/modelcontextprotocol/typescript-sdk.git#main:packages/client",
-    "@modelcontextprotocol/server": "git+https://github.com/modelcontextprotocol/typescript-sdk.git#main:packages/server",
+    "@modelcontextprotocol/sdk": "^1.25.1",
     "express": "^4.18.2",
     "cors": "^2.8.5",
     "react": "^18.3.1",
@@ -24,6 +29,7 @@
     "@types/cors": "^2.8.17",
     "@types/react": "^18.3.12",
     "typescript": "^5.3.3",
-    "tsx": "^4.7.0"
+    "tsx": "^4.7.0",
+    "only-allow": "^1.1.1"
   }
 }

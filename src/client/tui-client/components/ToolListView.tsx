@@ -2,7 +2,7 @@ import React from 'react';
 import { Box, Text } from 'ink';
 import { ToolSelector } from './ToolSelector.js';
 import type { AppState } from '../state/types.js';
-import type { Tool } from '@modelcontextprotocol/client';
+import type { Tool } from '@modelcontextprotocol/sdk';
 
 interface ToolListViewProps {
     state: AppState;

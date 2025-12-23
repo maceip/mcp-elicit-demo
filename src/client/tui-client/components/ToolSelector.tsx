@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Box, Text, useInput } from 'ink';
-import type { Tool } from '@modelcontextprotocol/client';
+import type { Tool } from '@modelcontextprotocol/sdk';
 import { JsonInput } from './JsonInput.js';
 import { ResultDisplay } from './ResultDisplay.js';
 
