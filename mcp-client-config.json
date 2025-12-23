@@ -1,0 +1,8 @@
+{
+  "servers": [
+    {
+      "name": "Local MCP Server",
+      "url": "http://localhost:3000/mcp"
+    }
+  ]
+}
